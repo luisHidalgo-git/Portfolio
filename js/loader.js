@@ -1,6 +1,7 @@
 const components = [
     'components/header.html',
     'components/home.html',
+    'components/experience.html',
     'components/education.html',
     'components/video.html',
     'components/technologies.html',
