@@ -216,14 +216,14 @@
         content: "Data Bases";
     }
     41%, 60% {
-        content: "Data Analysis";
+        content: "Data Analyst";
     }
     61%, 80% {
         content: "Cibersecurity";
     }
-    /* 81%, 100% {
-        content: "Programador";
-    } */
+    81%, 100% {
+        content: "IA";
+    }
 }
 
 @keyframes typing {
